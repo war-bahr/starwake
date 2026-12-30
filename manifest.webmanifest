@@ -1,0 +1,17 @@
+{
+  "name": "Starwake",
+  "short_name": "Starwake",
+  "description": "3D Space Opera arcade combat, mining, trading, raiding, and HQ station command.",
+  "start_url": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#060b16",
+  "theme_color": "#0a1628",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
