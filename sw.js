@@ -1,10 +1,10 @@
 /* Starwake offline shell. Bump CACHE when shipping a new build. */
-const CACHE = 'starwake-v1-0-0';
+const CACHE = 'starwake-v1-1-0';
 const ASSETS = [
   "./",
   "./assets/fuma-256-DAfnRia4.webp",
-  "./assets/index-8l0K7u8h.css",
-  "./assets/index-Cq6H7FU-.js",
+  "./assets/index-DFEoRmTc.js",
+  "./assets/index-eb7CECTX.css",
   "./favicon.svg",
   "./index.html",
   "./manifest.webmanifest"
